@@ -515,7 +515,6 @@ with lib; let
 in {
   config = mkIf cfg.enable {
     services.jellyfin = {
-      enable = true;
       inherit
         (cfg)
         user
